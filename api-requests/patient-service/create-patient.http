@@ -1,0 +1,13 @@
+### POST request to create a new patient
+POST http://localhost:4000/api/patient
+Content-Type: application/json
+
+{
+  "name": "Peter John Arao",
+  "address": "Bicol, Philippines",
+  "email": "hello@peterjohnarao.com",
+  "dateOfBirth": "1990-01-01",
+  "registrationDate": "2024-01-01"
+}
+
+###

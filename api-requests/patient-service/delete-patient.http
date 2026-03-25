@@ -1,0 +1,4 @@
+### DELETE a patient by ID
+DELETE http://localhost:4000/api/patient/asd
+
+###

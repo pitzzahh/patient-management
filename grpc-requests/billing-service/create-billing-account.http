@@ -1,0 +1,8 @@
+### Create Billing Account
+GRPC localhost:5001/BillingService/CreateBillingAccount
+
+{
+  "patient_id": "143",
+  "name": "Peter John Arao",
+  "email": "hello@peterjohnarao.com"
+}
