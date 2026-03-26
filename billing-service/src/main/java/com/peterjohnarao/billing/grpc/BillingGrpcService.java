@@ -1,8 +1,8 @@
 package com.peterjohnarao.billing.grpc;
 
-import billing.BillingRequest;
-import billing.BillingResponse;
-import billing.BillingServiceGrpc;
+import com.peterjohnarao.billing.proto.BillingRequest;
+import com.peterjohnarao.billing.proto.BillingResponse;
+import com.peterjohnarao.billing.proto.BillingServiceGrpc;
 import io.grpc.stub.StreamObserver;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.grpc.server.service.GrpcService;
